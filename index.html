@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qube - Generador de QR Instantáneo</title>
+    <meta name="description"
+        content="Qube: La forma más elegante de convertir enlaces en códigos QR. Rápido, simple y gratuito.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- QRCode.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="card">
+            <header>
+                <h1><i class="fa-solid fa-qrcode"></i> Qube</h1>
+                <p>Conecta tu mundo digital al instante.<br>Convierte enlaces en QR con estilo.</p>
+            </header>
+
+            <div class="input-group">
+                <input type="url" id="urlInput" placeholder="Ingresa tu URL aquí (ej. https://google.com)"
+                    autocomplete="off">
+                <button id="generateBtn">Generar <i class="fa-solid fa-magic"></i></button>
+            </div>
+
+            <div id="qr-container">
+                <div id="qrcode"></div>
+                <p id="placeholder-text">Tu código QR aparecerá aquí</p>
+            </div>
+
+            <div class="actions" style="display: none;">
+                <button id="downloadBtn" class="secondary-btn"><i class="fa-solid fa-download"></i> Descargar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
