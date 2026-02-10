@@ -15,18 +15,16 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!url) {
             input.focus();
             input.style.borderColor = '#ef4444';
-            setTimeout(() => input.style.borderColor = '', 2000);
+            setTimeout(() => input.style.borderColor = '#e5e7eb', 2000);
             return;
         }
 
         // Limpiar QR anterior
         qrContainer.innerHTML = '';
         placeholderText.style.display = 'none';
+        containerDiv.style.border = 'none';
+        containerDiv.style.background = 'white';
         containerDiv.classList.add('qr-visible');
-
-        if (input.style.borderColor) {
-            input.style.borderColor = '';
-        }
 
         // Generar QR
         qrCodeObj = new QRCode(qrContainer, {
