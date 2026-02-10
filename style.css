@@ -7,7 +7,8 @@
     --text-secondary: #65676B;
     --border-color: #DADDE1;
     --input-bg: #F0F2F5;
-    --border-radius: 8px; /* Facebook-like radius */
+    --border-radius: 8px;
+    /* Facebook-like radius */
     --shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
 }
 
@@ -18,7 +19,8 @@
 }
 
 body {
-    font-family: 'Segoe UI', Helvetica, Arial, sans-serif; /* System fonts */
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    /* System fonts */
     background-color: var(--bg-color);
     min-height: 100vh;
     display: flex;
@@ -36,17 +38,20 @@ body {
 
 .card {
     background: var(--card-bg);
-    padding: 20px; /* Reduced padding for cleaner look */
+    padding: 20px;
+    /* Reduced padding for cleaner look */
     border-radius: var(--border-radius);
     box-shadow: var(--shadow);
     width: 100%;
-    max-width: 400px; /* Slightly narrower */
+    max-width: 400px;
+    /* Slightly narrower */
     text-align: center;
     border: none;
 }
 
 header h1 {
-    font-size: 1.5rem; /* Smaller, cleaner header */
+    font-size: 1.5rem;
+    /* Smaller, cleaner header */
     font-weight: 700;
     color: var(--primary-color);
     margin-bottom: 0.5rem;
@@ -91,7 +96,8 @@ button {
     background-color: var(--primary-color);
     color: white;
     border: none;
-    padding: 10px 16px; /* Standard button size */
+    padding: 10px 16px;
+    /* Standard button size */
     border-radius: 6px;
     font-size: 1.1rem;
     font-weight: 700;
@@ -101,7 +107,8 @@ button {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    width: 100%; /* Full width button */
+    width: 100%;
+    /* Full width button */
 }
 
 button:hover {
@@ -121,7 +128,8 @@ button:active {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border: 1px solid var(--border-color); /* Subtle border instead of dashed */
+    border: 1px solid var(--border-color);
+    /* Subtle border instead of dashed */
     margin-bottom: 1rem;
     transition: all 0.3s ease;
 }
@@ -143,7 +151,8 @@ button:active {
 }
 
 .secondary-btn {
-    background-color: #42B72A; /* Facebook 'Create New Account' green for secondary action */
+    background-color: #42B72A;
+    /* Facebook 'Create New Account' green for secondary action */
     color: white;
     border: none;
     font-size: 1rem;
@@ -161,6 +170,7 @@ button:active {
         opacity: 0;
         transform: translateY(10px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
